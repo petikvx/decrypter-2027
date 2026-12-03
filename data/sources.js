@@ -1808,5 +1808,155 @@ window.DECRYPTER_2027.sources = [
     publisher: "RCI", type: "reference-media", publishedAt: "2026-11-23", verifiedAt: "2026-11-25",
     description: "Bardella du 30 novembre au 4 décembre, Mélenchon jusqu’au 18 décembre, d’après La Tribune Dimanche",
     url: "https://rci.fm/deuxiles/infos/Politique/Presidentielle-2027-Bardella-et-Melenchon-attendus-aux-Antilles-Glucksmann-et-Riner"
+  },
+  {
+    id: "opinionway-cnews-nov26-2026", category: "Opinion", name: "OpinionWay : intentions de vote à l’élection présidentielle 2027, vague 5 (CNews)",
+    publisher: "OpinionWay", type: "poll", publishedAt: "2026-11-26", verifiedAt: "2026-12-03",
+    description: "Rapport : terrain en ligne du 25 au 26 novembre, 912 inscrits issus de 1 020 personnes, quotas, marge 1,4 à 3,1 points pour un échantillon d’environ 1 000",
+    url: "https://www.opinion-way.com/wp-content/uploads/2026/11/OpinionWay-pour-CNEWS-Les-intentions-de-vote-a-lelection-presidentielle-2027-26-novembre-2026.pdf"
+  },
+  {
+    id: "cnews-opinionway-nov26-2026", category: "Opinion", name: "CNews : Le Pen favorite, Lisnard s’impose en troisième homme",
+    publisher: "CNews", type: "reference-media", publishedAt: "2026-11-26", verifiedAt: "2026-12-03",
+    description: "Compte rendu du sondage OpinionWay : Le Pen 33 %, Mélenchon 16 %, Lisnard 12 %, Philippe 8 % ; seconds tours",
+    url: "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e"
+  },
+  {
+    id: "franceinfo-lepen-outremer-nov27-2026", category: "Programmes", name: "franceinfo : Le Pen promet une « grande loi-programme » pour l’outre-mer",
+    publisher: "franceinfo / AFP", type: "reference-media", publishedAt: "2026-11-27", verifiedAt: "2026-12-03",
+    description: "Bouclier tarifaire aérien, réforme de l’octroi de mer, ministère d’État, déplacement Bardella puis Mayotte et La Réunion",
+    url: "https://www.franceinfo.fr/france/outremer/marine-le-pen-promet-une-grande-loi-programme-pour-l-outre-mer_8303604.html"
+  },
+  {
+    id: "rtl-larcher-diner-nov30-2026", category: "Primaires", name: "RTL : les divergences demeurent après le dîner organisé par Gérard Larcher",
+    publisher: "RTL / AFP", type: "reference-media", publishedAt: "2026-12-01", verifiedAt: "2026-12-03",
+    description: "Dîner du 30 novembre au Palais du Luxembourg ; Philippe refuse la primaire mais accepte des débats ; Lisnard conditionne les débats à une primaire",
+    url: "https://www.rtl.fr/actu/politique/les-divergences-demeurent-les-candidats-de-la-droite-et-du-centre-toujours-en-desaccord-sur-la-tenue-d-une-primaire-apres-la-reunion-avec-gerard-larcher-7900702407"
+  },
+  {
+    id: "bfmtv-larcher-diner-nov30-2026", category: "Primaires", name: "BFMTV : Larcher acte que les divergences sur une primaire demeurent",
+    publisher: "BFMTV", type: "reference-media", publishedAt: "2026-11-30", verifiedAt: "2026-12-03",
+    description: "Déclaration de Gérard Larcher après la réunion des quatre candidats de la droite et du centre",
+    url: "https://www.bfmtv.com/politique/elections/presidentielle/les-divergences-entre-les-participants-demeurent-gerard-larcher-s-exprime-apres-la-reunion-des-candidats-de-la-droite-et-du-centre_AN-202611300913.html"
+  },
+  {
+    id: "franceinfo-tondelier-accord-lfi-nov30-2026", category: "Alliances", name: "franceinfo : Tondelier annonce un accord des Écologistes avec LFI",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-11-30", verifiedAt: "2026-12-03",
+    description: "Annonce au 20 Heures de France 2 ; vote des adhérents du 10 au 13 décembre ; réactions de Mélenchon et de Jadot",
+    url: "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html"
+  },
+  {
+    id: "franceinfo-accord-lfi-ecolos-contenu-dec1-2026", category: "Alliances", name: "franceinfo : que contient l’accord entre LFI et les Écologistes ?",
+    publisher: "franceinfo / AFP", type: "reference-media", publishedAt: "2026-12-01", verifiedAt: "2026-12-03",
+    description: "Texte de 13 pages : 95 circonscriptions, Union populaire pour la VIe République, SMIC, retraites, Ukraine, OTAN",
+    url: "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html"
+  },
+  {
+    id: "leparisien-tondelier-accord-nov30-2026", category: "Alliances", name: "Le Parisien : Tondelier appelle les écologistes à voter l’accord avec LFI",
+    publisher: "Le Parisien", type: "reference-media", publishedAt: "2026-11-30", verifiedAt: "2026-12-03",
+    description: "Conseil fédéral extraordinaire le soir même ; décision finale renvoyée au 13 décembre",
+    url: "https://www.leparisien.fr/elections/presidentielle/je-soutiens-cet-accord-et-jappelle-les-ecologistes-a-le-voter-marine-tondelier-a-tope-avec-lfi-pour-2027-30-11-2026-PKIKGTA7VVHRDAGJNEDYQSW4C4.php"
+  },
+  {
+    id: "lefigaro-tondelier-accord-nov30-2026", category: "Alliances", name: "Le Figaro : Tondelier annonce qu’un accord a été trouvé avec les Insoumis",
+    publisher: "Le Figaro", type: "reference-media", publishedAt: "2026-11-30", verifiedAt: "2026-12-03",
+    description: "Annonce au 20 Heures de France 2, douze jours après la main tendue à Mélenchon",
+    url: "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-tondelier-annonce-qu-un-accord-a-ete-trouve-avec-les-insoumis-20261130"
+  },
+  {
+    id: "franceinfo-bardella-martinique-dec2-2026", category: "Campagne", name: "franceinfo : en Martinique, Bardella visite la prison de Ducos",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-02", verifiedAt: "2026-12-03",
+    description: "Tournée antillaise commencée le 30 novembre ; places de prison et interpellations d’opposants",
+    url: "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html"
+  },
+  {
+    id: "franceinfo-bardella-guadeloupe-dec3-2026", category: "Campagne", name: "franceinfo : en Guadeloupe, Bardella réunit des militants RN à Baie-Mahault",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Arrivée le 2 décembre, réunion d’environ 200 militants, lieu tenu secret jusqu’au dernier moment",
+    url: "https://www.franceinfo.fr/politique/jordan-bardella/on-voudrait-un-changement-radical-en-guadeloupe-jordan-bardella-accueilli-par-les-militants-rn-mais-chahute-par-des-opposants_8312475.html"
+  },
+  {
+    id: "europe1-bardella-guadeloupe-2026", category: "Campagne", name: "Europe 1 : Bardella fait campagne en Guadeloupe sur l’eau, la vie chère et l’insécurité",
+    publisher: "Europe 1 / AFP", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Promesses sur l’octroi de mer et la loi-programme ; réunion au vélodrome de Gourdeliane",
+    url: "https://www.europe1.fr/politique/bardella-en-guadeloupe-le-rn-fait-campagne-sur-leau-la-vie-chere-et-linsecurite-1249997"
+  },
+  {
+    id: "ifop-vague8-dec1-2026", category: "Opinion", name: "Ifop-Fiducial : baromètre de l’élection présidentielle, vague 8",
+    publisher: "Ifop-Fiducial", type: "poll", publishedAt: "2026-12-01", verifiedAt: "2026-12-03",
+    description: "Terrain en ligne du 27 au 30 novembre, 1 694 inscrits issus de 1 820 personnes, quotas ; Le Pen 34–39 %, Lisnard jusqu’à 22 % s’il est seul",
+    url: "https://www.ifopgroup.com/article/barometre-de-lelection-presidentielle-vague-8-2/"
+  },
+  {
+    id: "ifop-vague8-pdf-2026", category: "Opinion", name: "Ifop-Fiducial : résultats d’ensemble de la vague 8",
+    publisher: "Ifop-Fiducial", type: "poll", publishedAt: "2026-12-01", verifiedAt: "2026-12-03",
+    description: "Rapport PDF : hypothèses de premier et de second tour, dont Lisnard candidat unique à 22 %",
+    url: "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf"
+  },
+  {
+    id: "ifop-vague8-notice-2026", category: "Opinion", name: "Commission des sondages : notice Ifop du 1er décembre 2026",
+    publisher: "Commission des sondages", type: "poll", publishedAt: "2026-12-01", verifiedAt: "2026-12-03",
+    description: "Notice technique de la vague 8 Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
+    url: "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+  },
+  {
+    id: "lcp-attal-programme-dec2-2026", category: "Programmes", name: "LCP : Attal présente 74 engagements et donne jusqu’à Noël pour un mode de départage",
+    publisher: "LCP", type: "reference-media", publishedAt: "2026-12-02", verifiedAt: "2026-12-03",
+    description: "Conférence de presse au Pavillon Élysée : livret de 70 pages, 200 000 exemplaires, réunion proposée en janvier si pas de primaire",
+    url: "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+  },
+  {
+    id: "franceinfo-riner-maintien-dec2-2026", category: "Candidatures", name: "franceinfo : Riner assure qu’il ira « au bout de cette campagne »",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-02", verifiedAt: "2026-12-03",
+    description: "Démenti des rumeurs de retrait, publié sur X le 2 décembre",
+    url: "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html"
+  },
+  {
+    id: "bfmtv-riner-maintien-dec3-2026", category: "Candidatures", name: "BFMTV : « Je n’ai jamais renoncé à un combat », assure Teddy Riner",
+    publisher: "BFMTV", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Maintien de la candidature face aux rumeurs de retrait",
+    url: "https://www.bfmtv.com/politique/elections/presidentielle/je-n-ai-jamais-renonce-a-un-combat-teddy-riner-assure-maintenir-sa-candidature-pour-la-presidentielle-2027_AV-202612030310.html"
+  },
+  {
+    id: "franceinfo-philippe-macron-dec3-2026", category: "Candidatures", name: "franceinfo : Philippe juge le second quinquennat de Macron « le plus raté de la Ve République »",
+    publisher: "franceinfo / AFP", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Propos tenus le 2 décembre au média Le Crayon ; rupture avec Emmanuel Macron",
+    url: "https://www.franceinfo.fr/politique/edouard-philippe/le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312316.html"
+  },
+  {
+    id: "franceinfo-bouamrane-retrait-dec3-2026", category: "Candidatures", name: "franceinfo : Bouamrane retire sa candidature et soutient Glucksmann",
+    publisher: "franceinfo / AFP", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Annonce sur BFMTV ; présence prévue au meeting de La Villette le 6 décembre",
+    url: "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html"
+  },
+  {
+    id: "lefigaro-bouamrane-retrait-dec3-2026", category: "Candidatures", name: "Le Figaro : Bouamrane retire sa candidature et rejoint Glucksmann",
+    publisher: "Le Figaro", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Retrait du maire de Saint-Ouen au profit de Raphaël Glucksmann",
+    url: "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rejoint-raphael-glucksmann-20261203"
+  },
+  {
+    id: "rtl-lepen-palestine-dec3-2026", category: "Programmes", name: "RTL : Le Pen promet de dénoncer la reconnaissance de la Palestine si elle est élue",
+    publisher: "RTL / AFP", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Déclaration devant l’Association de la presse diplomatique : « un État du Hamas » pour l’heure, défense de deux États ensuite",
+    url: "https://www.rtl.fr/actu/politique/un-etat-du-hamas-pour-l-heure-marine-le-pen-assure-qu-elle-denoncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-elue-presidente-7900703427"
+  },
+  {
+    id: "franceinfo-lepen-palestine-dec3-2026", category: "Programmes", name: "franceinfo : Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Annonce du 3 décembre, si elle est élue en 2027",
+    url: "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-souhaite-revenir-sur-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-presidente_8312739.html"
+  },
+  {
+    id: "glucksmann-meeting-villette-2026", category: "Campagne", name: "Site de campagne : meeting de Raphaël Glucksmann le 6 décembre à Paris",
+    publisher: "glucks2027.fr", type: "official", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Paris Event Center, porte de la Villette, dimanche 6 décembre, début à 14 h 30",
+    url: "https://glucks2027.fr/meeting/"
+  },
+  {
+    id: "melenchon-meeting-robert-2026", category: "Campagne", name: "Site de campagne : meeting de Jean-Luc Mélenchon au Robert le 13 décembre",
+    publisher: "melenchon2027.fr", type: "official", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
+    description: "Domaine de l’Eden, Le Robert (Martinique), le 13 décembre à 17 h heure locale",
+    url: "https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert/"
   }
 ];
