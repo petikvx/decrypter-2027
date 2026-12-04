@@ -1958,5 +1958,71 @@ window.DECRYPTER_2027.sources = [
     publisher: "melenchon2027.fr", type: "official", publishedAt: "2026-12-03", verifiedAt: "2026-12-03",
     description: "Domaine de l’Eden, Le Robert (Martinique), le 13 décembre à 17 h heure locale",
     url: "https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert/"
+  },
+  {
+    id: "franceinfo-philippe-retrait-dec3-2026", category: "Candidatures", name: "franceinfo : Philippe écarte l’hypothèse d’un retrait",
+    publisher: "franceinfo / ICI RCFM", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-04",
+    description: "Propos tenus le 3 décembre à Ajaccio : « je vais pleinement la jouer »",
+    url: "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html"
+  },
+  {
+    id: "ici-philippe-retrait-dec3-2026", category: "Candidatures", name: "ICI : malgré la percée de Lisnard, Philippe écarte un retrait",
+    publisher: "ICI RCFM", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-04",
+    description: "Interview en marge du meeting d’Ajaccio, le 3 décembre",
+    url: "https://www.ici.fr/corse/corse-du-sud-2a/ajaccio/presidentielle-malgre-la-percee-de-david-lisnard-edouard-philippe-ecarte-sur-ici-l-hypothese-d-un-retrait-9297136"
+  },
+  {
+    id: "franceinfo-roussel-maintien-dec3-2026", category: "Candidatures", name: "franceinfo : Roussel promet d’être « sur la ligne de départ » en avril",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-03", verifiedAt: "2026-12-04",
+    description: "Invité du 20 Heures de France 2 le 3 décembre : un candidat unique à gauche « ne permet pas de gagner »",
+    url: "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html"
+  },
+  {
+    id: "leparisien-roussel-maintien-dec4-2026", category: "Candidatures", name: "Le Parisien : Roussel affirme qu’un candidat unique de la gauche « ne permet pas de gagner »",
+    publisher: "Le Parisien", type: "reference-media", publishedAt: "2026-12-04", verifiedAt: "2026-12-04",
+    description: "Maintien de candidature après l’interview du 3 décembre sur France 2",
+    url: "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-fabien-roussel-affirme-quun-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-04-12-2026-GKOI244RAJB3FNX22KBJ2NUJIY.php"
+  },
+  {
+    id: "franceinfo-bardella-convoi-dec4-2026", category: "Campagne", name: "franceinfo : le convoi de Bardella bloqué en Guadeloupe, plainte envisagée",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-04", verifiedAt: "2026-12-04",
+    description: "Incident du 3 décembre au soir à Pointe-à-Pitre ; Bardella dénonce un « guet-apens »",
+    url: "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html"
+  },
+  {
+    id: "leparisien-lepen-lfi-dec4-2026", category: "Campagne", name: "Le Parisien : Le Pen dénonce une « stratégie de la tension de LFI » après le blocage en Guadeloupe",
+    publisher: "Le Parisien / AFP", type: "reference-media", publishedAt: "2026-12-04", verifiedAt: "2026-12-04",
+    description: "Déclaration sur X le 4 décembre ; réaction de Jean-Noël Barrot également rapportée",
+    url: "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lextreme-gauche-a-choisi-de-pourrir-cette-campagne-lance-marine-le-pen-apres-le-deplacement-de-jordan-bardella-en-guadeloupe-04-12-2026-LKNWB67E55GBVBMRN3UMMYWGOI.php"
+  },
+  {
+    id: "leparisien-amiel-coalition-dec4-2026", category: "Candidatures", name: "Le Parisien : Amiel plaide pour une coalition du centre gauche à la droite républicaine",
+    publisher: "Le Parisien / AFP", type: "reference-media", publishedAt: "2026-12-04", verifiedAt: "2026-12-04",
+    description: "Propos tenus le 4 décembre sur franceinfo par le ministre, soutien d’Attal",
+    url: "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-ministre-charge-des-comptes-publics-david-amiel-plaide-pour-une-coalition-du-centre-gauche-a-la-droite-republicaine-04-12-2026-Z47FT67VKFAYJJXTUAOUDYTCOU.php"
+  },
+  {
+    id: "franceinfo-direct-dec4-2026", category: "Campagne", name: "franceinfo : direct du 4 décembre, Amiel, Bardella et le débat sur l’IA",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-04", verifiedAt: "2026-12-04",
+    description: "Direct actualisé dans la journée : propos d’Amiel, réactions au blocage en Guadeloupe, extraits du débat",
+    url: "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html"
+  },
+  {
+    id: "rtl-debat-ia-dec4-2026", category: "Campagne", name: "RTL : débat sur l’intelligence artificielle, ce que proposent les cinq candidats",
+    publisher: "RTL", type: "reference-media", publishedAt: "2026-12-04", verifiedAt: "2026-12-04",
+    description: "Sommet Adopt AI à Paris, 14 h 30 ; Attal, Glucksmann, Le Pen, Philippe et Retailleau ; Mélenchon et Lisnard absents",
+    url: "https://www.rtl.fr/actu/politique/en-direct-grand-debat-sur-l-ia-suivez-le-face-a-face-de-cinq-candidats-a-la-presidentielle-2027-7900703829"
+  },
+  {
+    id: "ladepeche-debat-ia-dec4-2026", category: "Campagne", name: "La Dépêche : ce qu’il faut retenir du débat sur l’IA",
+    publisher: "La Dépêche", type: "reference-media", publishedAt: "2026-12-04", verifiedAt: "2026-12-04",
+    description: "Compte rendu du débat d’environ deux heures au Grand Palais, diffusé par BFMTV",
+    url: "https://www.ladepeche.fr/2026/12/04/presidentielle-2027-ce-quil-faut-retenir-du-premier-debat-sur-lintelligence-artificielle-entre-le-pen-retailleau-attal-philippe-et-glucksmann-13686768.php"
+  },
+  {
+    id: "leparisien-debat-ia-dec4-2026", category: "Campagne", name: "Le Parisien : débat entre Retailleau, Le Pen, Philippe, Glucksmann et Attal sur l’IA",
+    publisher: "Le Parisien", type: "reference-media", publishedAt: "2026-12-04", verifiedAt: "2026-12-04",
+    description: "Direct du débat du 4 décembre au sommet Adopt AI",
+    url: "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-glucksmann-attal-philippe-retailleau-le-pen-suivez-le-debat-sur-lintelligence-artificielle-entre-ces-cinq-candidats-04-12-2026-DYXQJWRBRBDFFH4MCT635AHH44.php"
   }
 ];

@@ -1746,3 +1746,12 @@ changé et pourquoi.
 - **Fichiers modifiés** : `index.html`, `data/events.js`, `data/candidates.js`, `data/sources.js`, `docs/PROJECT_HISTORY.md`.
 - **Vérifications** : `node --check`, identifiants et URL de sources uniques, références valides, `git diff --check`.
 - **Résultat** : édition du 3 décembre ; commit et push sur `main`.
+
+## 2026-12-04 18:50 Europe/Paris (UTC+1) — mise à jour manuelle
+
+- **Environnement** : Grok Bot, passe manuelle (la routine planifiée est en pause et n’a pas été modifiée).
+- **Travail effectué** : chronologie depuis l’édition du 3 décembre : Philippe écarte un retrait à Ajaccio (3 déc.) ; Roussel maintient sa candidature sur France 2 (3 déc.) ; blocage du convoi de Bardella à Pointe-à-Pitre (3 déc. au soir) et réactions du 4 décembre (plainte de Yoann Gillet, Le Pen, Barrot) ; Amiel appelle à une coalition du centre gauche à la droite (4 déc.) ; débat sur l’IA au sommet Adopt AI (4 déc.). Rendez-vous à venir inchangés (meeting de Glucksmann le 6 déc., vote écologiste 10–13 déc., Mélenchon aux Antilles, Le Pen à Mayotte et à La Réunion, QPC le 16 déc.). Fiches et `data/polls.js` inchangés (aucun nouveau sondage d’intentions de vote depuis l’Ifop du 1er décembre ; la série historique reste limitée à l’hypothèse Philippe–Le Pen). Rubrique « Insolite » inchangée (rien de neuf à la fois vérifiable, daté et pertinent). Date d’édition et bandeau mis à jour. Onze sources ajoutées.
+- **Sources consultées** : franceinfo et ICI RCFM (Philippe, 3 déc.) ; franceinfo et Le Parisien (Roussel, 3–4 déc.) ; franceinfo et Le Parisien / AFP (Bardella, Le Pen, 4 déc.) ; Le Parisien / AFP et direct franceinfo (Amiel, 4 déc.) ; RTL, La Dépêche et Le Parisien (débat IA, 4 déc.). Vérification sans nouveauté de fond : aucun sondage postérieur à l’Ifop vague 8 ; pas de réaction officielle de LFI établie après le blocage en Guadeloupe ; Cour de cassation (QPC le 16 déc.).
+- **Fichiers modifiés** : `index.html`, `data/events.js`, `data/sources.js`, `docs/PROJECT_HISTORY.md`.
+- **Vérifications** : `node --check`, identifiants et URL de sources uniques, `git diff --check`.
+- **Résultat** : édition du 4 décembre ; commit et push sur `main`.
