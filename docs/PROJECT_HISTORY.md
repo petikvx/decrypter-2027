@@ -1755,3 +1755,12 @@ changé et pourquoi.
 - **Fichiers modifiés** : `index.html`, `data/events.js`, `data/sources.js`, `docs/PROJECT_HISTORY.md`.
 - **Vérifications** : `node --check`, identifiants et URL de sources uniques, `git diff --check`.
 - **Résultat** : édition du 4 décembre ; commit et push sur `main`.
+
+## 2026-12-06 09:20 Europe/Paris (UTC+1) — routine Grok Bot
+
+- **Environnement** : routine Grok Bot (mise à jour hebdomadaire planifiée).
+- **Travail effectué** : chronologie depuis l’édition du 4 décembre : recours de Retailleau devant le Conseil constitutionnel sur les dates du scrutin (4–5 déc.) ; Toluna Harris vague 11 (2–3 déc., 2 103 inscrits, rapport daté du 7 déc., repris dès le 5) ; meeting de Mélenchon au Havre (5 déc.) ; Le Pen sur LCI : dernière campagne en cas de défaite, OTAN (5 déc.) ; tribune de 187 parlementaires pour un débat des quatre candidats de la droite et du centre, soirée proposée le 12 janvier (5–6 déc.). Entrée « À venir » du 6 décembre complétée (Roussel à Avion, Le Pen à Atreju à Rome, enquête Ipsos BVA–Cevipof) ; ajout du 12 janvier. Bandeau et date d’édition mis à jour. Fiches, analyses, scénarios et `data/polls.js` inchangés (les fourchettes du graphique ne reprennent pas encore Lisnard : à réexaminer lors d’une révision éditoriale). Rubrique « Insolite » passée en revue, inchangée. Onze sources ajoutées.
+- **Sources consultées** : rapport Toluna Harris Interactive vague 11 (PDF) et L’Indépendant ; franceinfo et Le Monde (Retailleau) ; La Croix et TF1 Info (5 déc.) ; Le Figaro (Le Pen, LCI) ; franceinfo et La Tribune Dimanche (tribune) ; directs Le Monde et franceinfo du 6 déc.
+- **Fichiers modifiés** : `index.html`, `data/events.js`, `data/sources.js`, `docs/PROJECT_HISTORY.md`.
+- **Vérifications** : `node --check` sur `app.js` et `data/*.js`, identifiants et URL de sources uniques, `git diff --check`.
+- **Résultat** : édition du 6 décembre ; commit et push sur `main`.

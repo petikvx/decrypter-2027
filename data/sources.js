@@ -2024,5 +2024,71 @@ window.DECRYPTER_2027.sources = [
     publisher: "Le Parisien", type: "reference-media", publishedAt: "2026-12-04", verifiedAt: "2026-12-04",
     description: "Direct du débat du 4 décembre au sommet Adopt AI",
     url: "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-glucksmann-attal-philippe-retailleau-le-pen-suivez-le-debat-sur-lintelligence-artificielle-entre-ces-cinq-candidats-04-12-2026-DYXQJWRBRBDFFH4MCT635AHH44.php"
+  },
+  {
+    id: "toluna-harris-v11-dec-2026", category: "Opinion", name: "Toluna Harris Interactive : baromètre présidentielle 2027, vague 11 (M6 / RTL / L’Express)",
+    publisher: "Toluna Harris Interactive", type: "poll", publishedAt: "2026-12-07", verifiedAt: "2026-12-06",
+    description: "Terrain du 2 au 3 décembre 2026, 2 103 inscrits issus d’un échantillon de 2 435, en ligne, quotas ; six hypothèses de premier tour et deux seconds tours",
+    url: "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf"
+  },
+  {
+    id: "lindependant-harris-v11-dec5-2026", category: "Opinion", name: "L’Indépendant : Lisnard sur les talons de Mélenchon (sondage Harris du 3 décembre)",
+    publisher: "L’Indépendant", type: "reference-media", publishedAt: "2026-12-05", verifiedAt: "2026-12-06",
+    description: "Reprise des résultats de la vague 11 Toluna Harris Interactive",
+    url: "https://www.lindependant.fr/2026/12/05/sondage-presidentielle-2027-lisnard-sur-les-talons-de-melenchon-pour-aller-au-deuxieme-tour-contre-marine-le-pen-13687919.php"
+  },
+  {
+    id: "franceinfo-retailleau-conseil-constit-dec5-2026", category: "Campagne", name: "franceinfo : Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-05", verifiedAt: "2026-12-06",
+    description: "Recours daté du 4 décembre demandant les dimanches 11 et 25 avril 2027",
+    url: "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html"
+  },
+  {
+    id: "lemonde-retailleau-conseil-constit-dec5-2026", category: "Campagne", name: "Le Monde : Retailleau conteste les dates de l’élection devant le Conseil constitutionnel",
+    publisher: "Le Monde", type: "reference-media", publishedAt: "2026-12-05", verifiedAt: "2026-12-06",
+    description: "Crainte d’« expressions politiques » lors du 1er-Mai, veille du second tour",
+    url: "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-contester-les-dates-de-l-election-par-crainte-d-expressions-politiques-lors-du-1er-mai_6818538_6205049.html"
+  },
+  {
+    id: "lacroix-direct-dec5-2026", category: "Campagne", name: "La Croix : meeting de Mélenchon au Havre, résumé du 5 décembre",
+    publisher: "La Croix", type: "reference-media", publishedAt: "2026-12-05", verifiedAt: "2026-12-06",
+    description: "Direct avec AFP : meeting du Havre, recours de Retailleau, Villepin sur Lisnard",
+    url: "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130"
+  },
+  {
+    id: "tf1info-direct-dec5-2026", category: "Campagne", name: "TF1 Info : Mélenchon au Havre, Le Pen sur LCI, résumé du 5 décembre",
+    publisher: "TF1 Info", type: "reference-media", publishedAt: "2026-12-05", verifiedAt: "2026-12-06",
+    description: "Déclarations de Marine Le Pen sur LCI (dernière campagne, OTAN, Lisnard) et du meeting du Havre",
+    url: "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-2027-sondage-candidats-melenchon-le-pen-riner-lisnard-philippe-macron-budget-2027-lecornu-les-dernieres-infos-aujourd-hui-2480017.html"
+  },
+  {
+    id: "lefigaro-le-pen-derniere-campagne-dec5-2026", category: "Campagne", name: "Le Figaro : Le Pen assure qu’elle ne se représentera pas en cas de défaite",
+    publisher: "Le Figaro", type: "reference-media", publishedAt: "2026-12-05", verifiedAt: "2026-12-06",
+    description: "Direct du 5 décembre ; entretien sur LCI avec Darius Rochebin",
+    url: "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-meeting-havre-bruno-retailleau-raphael-glucksmann-fabien-roussel-20261205"
+  },
+  {
+    id: "franceinfo-tribune-187-parlementaires-dec5-2026", category: "Alliances", name: "franceinfo : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-05", verifiedAt: "2026-12-06",
+    description: "Tribune mise en ligne par La Tribune Dimanche ; répartition des signataires LR, Renaissance, Horizons, Liot, MoDem",
+    url: "https://www.franceinfo.fr/elections/chacun-pourra-y-dire-ce-qu-il-propose-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_8316834.html"
+  },
+  {
+    id: "latribune-debat-12-janvier-dec6-2026", category: "Alliances", name: "La Tribune Dimanche : Attal, Philippe et Retailleau acceptent de débattre le 12 janvier, Lisnard temporise",
+    publisher: "La Tribune Dimanche", type: "reference-media", publishedAt: "2026-12-06", verifiedAt: "2026-12-06",
+    description: "Tribune à l’initiative d’Antoine Vermorel ; date proposée du mardi 12 janvier à 20 h (article réservé aux abonnés)",
+    url: "https://www.latribune.fr/article/la-tribune-dimanche/politique/4914723202498/attal-philippe-et-retailleau-acceptent-de-debattre-face-aux-parlementaires-le-12-janvier-lisnard-temporise"
+  },
+  {
+    id: "lemonde-direct-dec6-2026", category: "Campagne", name: "Le Monde : direct du 6 décembre (Glucksmann, Roussel, Le Pen à Rome)",
+    publisher: "Le Monde", type: "reference-media", publishedAt: "2026-12-06", verifiedAt: "2026-12-06",
+    description: "Agenda du 6 décembre : meetings de Glucksmann et Roussel à 14 h 30, Le Pen à Atreju à 16 h, enquête Ipsos BVA–Cevipof",
+    url: "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-cette-nouvelle-journee-de-meetings-avec-raphael-glucksmann-a-paris-et-fabien-roussel-dans-le-pas-de-calais-marine-le-pen-attendue-en-italie-aux-cotes-de-giorgia-meloni_6818550_823448.html"
+  },
+  {
+    id: "franceinfo-direct-dec6-2026", category: "Campagne", name: "franceinfo : journée du 6 décembre, meetings de Glucksmann à Paris et de Roussel à Avion",
+    publisher: "franceinfo", type: "reference-media", publishedAt: "2026-12-06", verifiedAt: "2026-12-06",
+    description: "Mélenchon a rassemblé 10 000 personnes au Havre selon LFI ; tribune des 187 parlementaires",
+    url: "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
   }
 ];
